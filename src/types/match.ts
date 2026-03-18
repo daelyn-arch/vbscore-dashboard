@@ -172,6 +172,13 @@ export interface RunningScoreEntry {
   team: TeamSide;
 }
 
+export interface RotationState {
+  homeLineup: Lineup;
+  awayLineup: Lineup;
+  servingTeam: TeamSide;
+  serverNumber: number;
+}
+
 export interface SubstitutionRecord {
   playerIn: number;
   playerOut: number;

@@ -1,10 +1,9 @@
 import { PDFDocument, rgb, PDFName, TextAlignment, degrees, StandardFonts } from 'pdf-lib';
 import type { PDFPage } from 'pdf-lib';
-import type { MatchState, TeamSide, CourtPosition, PointEvent, MatchEvent, SetData, SanctionRecipient } from '@/types/match';
+import type { MatchState, TeamSide, CourtPosition, PointEvent, MatchEvent, SetData } from '@/types/match';
 import {
   getSetScore,
   getSetsWon,
-  getSetSummary,
   getServiceRounds,
   getSubstitutions,
   getTimeouts,
@@ -1331,7 +1330,7 @@ export async function fillScoresheet(state: MatchState, { flatten = true }: { fl
   }
 
   const pdfBytes = await doc.save();
-  return new Blob([pdfBytes], { type: 'application/pdf' });
+  return new Blob([pdfBytes as BlobPart], { type: 'application/pdf' });
 }
 
 export async function downloadScoresheet(state: MatchState) {
