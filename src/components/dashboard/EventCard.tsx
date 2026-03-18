@@ -33,7 +33,7 @@ export function EventCard({ match }: EventCardProps) {
           </span>
         ) : (
           <span className="px-2 py-0.5 text-xs rounded-full bg-yellow-900/50 text-yellow-400 border border-yellow-800">
-            In Progress
+            Live
           </span>
         )}
       </div>

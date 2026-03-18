@@ -45,7 +45,7 @@ export function MatchHeader({ match }: MatchHeaderProps) {
       ) : (
         <div className="text-center mb-4">
           <span className="px-2 py-0.5 text-xs rounded-full bg-yellow-900/50 text-yellow-400 border border-yellow-800">
-            In Progress — Set {match.currentSetIndex + 1}
+            Live — Set {match.currentSetIndex + 1}
           </span>
         </div>
       )}
